@@ -1,0 +1,7 @@
+cargo:rustc-link-arg=-T/Users/mustafaturhan/Downloads/NixaOS/kernel/linker.ld
+cargo:rerun-if-changed=/Users/mustafaturhan/Downloads/NixaOS/kernel/linker.ld
+cargo:rerun-if-changed=/Users/mustafaturhan/Downloads/NixaOS/kernel/c/nixa_gfx.h
+cargo:rerun-if-changed=/Users/mustafaturhan/Downloads/NixaOS/kernel/c/nixa_blur.c
+cargo:rerun-if-changed=/Users/mustafaturhan/Downloads/NixaOS/kernel/c/nixa_math.c
+cargo:rustc-link-search=native=/Users/mustafaturhan/Downloads/NixaOS/kernel/target/aarch64-unknown-none/release/build/nixa-kernel/63fb9c363847489d/out
+cargo:rustc-link-lib=static=nixa_c
