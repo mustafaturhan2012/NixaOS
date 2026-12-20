@@ -36,10 +36,10 @@ The project currently boots through UEFI in QEMU and includes a graphical deskto
 
 ## Screenshots
 
-Add screenshots of nixaOS here. For example:
 
-```md
-![nixaOS desktop](docs/images/desktop.png)
+<img width="624" height="528" alt="Screenshot 2026-12-20 at 4 18 01 PM" src="https://github.com/user-attachments/assets/736eeeae-70d6-46d0-bc30-2d03a66ed19b" />
+
+
 ```
 
 ## Running nixaOS
@@ -91,4 +91,4 @@ Before submitting a change, please read [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-No license has been selected yet. Until a license is added, the default copyright rules apply; permission to reuse, modify, or redistribute the code is not automatically granted.
+GPL-3.0
